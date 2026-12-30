@@ -1,29 +1,27 @@
 
 ### Hi there 👋, my name is Oleh
-#### Lead front end web development.
+#### Lead Front-End Web Developer | React & Next.js | AI Integration | Software Engineering | MSIT Candidate.
 
-As a Lead Front-End Web Developer, I specialize in building scalable, responsive, and high-performance user interfaces using modern JavaScript frameworks like React. 
-I lead cross-functional teams, define front-end architecture, and ensure best practices in design systems, code quality, and accessibility. 
-With a strong eye for UX/UI and a passion for clean, maintainable code, I thrive on delivering seamless digital experiences.
+I'm a technology professional and Lead Front-End Web Developer with 6+ years of experience building modern, scalable, and user-focused web applications.
 
-- Front-end architecture & performance optimization
-- Component-based design & reusable UI systems
-- Team leadership, mentoring, and code reviews
-- Collaboration with designers, back-end engineers, and product teams
-- Advocating for modern front-end standards and accessibility (WCAG)
+Currently, I work at **SUNY Empire State University**, where I contribute to the development and improvement of digital experiences supporting students, faculty, and the university community. My responsibilities extend beyond front-end development into broader IT initiatives, application architecture, accessibility, and the exploration of emerging technologies.
 
-Skills:   HTML / CSS / JS.
+My technical interests and expertise include:
 
-Frameworks and Libraries: Bootstrap / Tailwind / MUI / React.js / Node.js.
+- **Front-End Development:** React, Next.js, TypeScript, JavaScript, Tailwind CSS.
+- **Application Development:** Modern web architectures, API integrations, responsive interfaces, and performance optimization.
+- **Content Management Systems:** Drupal, T4, and enterprise CMS platforms.
+- **AI & Automation:** AI-powered applications, Microsoft Copilot Studio, intelligent agents, and LLM integrations.
+- **Accessibility:** Building inclusive and accessible digital experiences aligned with WCAG standards.
+- **Product Development:** Turning ideas into practical software solutions, from initial concepts to functional applications.
 
-Preprocessors: SCSS, SASS.
+I'm particularly interested in the intersection of **Artificial Intelligence, software engineering, security and higher education**. I enjoy exploring how emerging technologies can improve existing processes, simplify complex workflows, and create better digital experiences.
 
-Tools: vite / gulp / git / npm / debugging tools.
+Beyond my professional career in technology, I have a background in professional soccer and hold a UEFA A coaching license. Having transitioned from professional athletics into technology, I bring a strong sense of discipline, leadership, teamwork, and continuous improvement to everything I do.
 
-Graphic redactors: Figma / Photoshop / Indesign.
+I'm currently pursuing a **Master of Science in Information Technology at SUNY Empire State University**, further expanding my knowledge of modern IT systems and emerging technologies.
 
-
-- 🌱 I’m currently learning Typescript
+I enjoy building things, solving problems, experimenting with new technologies, and continuously developing both professionally and personally.
 - 📫 How to reach me: okyrylenko2022@gmail.com
 
 
